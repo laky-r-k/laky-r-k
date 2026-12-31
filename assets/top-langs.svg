@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="220" viewBox="0 0 495 220" role="img" aria-labelledby="title">
-<title id="title">Top languages</title>
-<rect x="1" y="1" width="493" height="218" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<text x="24" y="34" font-size="18" fill="#24292f" font-weight="600">Top Languages</text>
-<text x="24" y="74" font-size="13" fill="#24292f" font-weight="normal">Python</text>
-<text x="450" y="74" font-size="12" fill="#57606a" font-weight="normal">65.7%</text>
-<rect x="24" y="79" width="446" height="6" rx="3" fill="#eaeef2"/>
-<rect x="24" y="79" width="293.03" height="6" rx="3" fill="#3572A5"/>
-<text x="24" y="104" font-size="13" fill="#24292f" font-weight="normal">TypeScript</text>
-<text x="450" y="104" font-size="12" fill="#57606a" font-weight="normal">12.8%</text>
-<rect x="24" y="109" width="446" height="6" rx="3" fill="#eaeef2"/>
-<rect x="24" y="109" width="57.13" height="6" rx="3" fill="#f1e05a"/>
-<text x="24" y="134" font-size="13" fill="#24292f" font-weight="normal">HTML</text>
-<text x="450" y="134" font-size="12" fill="#57606a" font-weight="normal">10.0%</text>
-<rect x="24" y="139" width="446" height="6" rx="3" fill="#eaeef2"/>
-<rect x="24" y="139" width="44.62" height="6" rx="3" fill="#e34c26"/>
-<text x="24" y="164" font-size="13" fill="#24292f" font-weight="normal">JavaScript</text>
-<text x="450" y="164" font-size="12" fill="#57606a" font-weight="normal">6.5%</text>
-<rect x="24" y="169" width="446" height="6" rx="3" fill="#eaeef2"/>
-<rect x="24" y="169" width="29.10" height="6" rx="3" fill="#563d7c"/>
-<text x="24" y="194" font-size="13" fill="#24292f" font-weight="normal">C++</text>
-<text x="450" y="194" font-size="12" fill="#57606a" font-weight="normal">3.4%</text>
-<rect x="24" y="199" width="446" height="6" rx="3" fill="#eaeef2"/>
-<rect x="24" y="199" width="15.16" height="6" rx="3" fill="#89e051"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" role="img" aria-labelledby="title desc">
+<title id="title">Language breakdown</title>
+<desc id="desc">languages across my projects</desc>
+<rect x="1" y="1" width="493" height="188" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="18" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="start">$ languages across my projects</text>
+<path d="M16 39H479" stroke="#30363d"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#30363d" stroke-width="12"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#58a6ff" stroke-width="12" stroke-dasharray="177.51 92.67" stroke-dashoffset="-0.00" transform="rotate(-90 104 119)"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#3fb950" stroke-width="12" stroke-dasharray="34.61 235.57" stroke-dashoffset="-177.51" transform="rotate(-90 104 119)"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#d2a8ff" stroke-width="12" stroke-dasharray="27.03 243.15" stroke-dashoffset="-212.12" transform="rotate(-90 104 119)"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#f0883e" stroke-width="12" stroke-dasharray="17.63 252.55" stroke-dashoffset="-239.15" transform="rotate(-90 104 119)"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#79c0ff" stroke-width="12" stroke-dasharray="9.18 261.00" stroke-dashoffset="-256.78" transform="rotate(-90 104 119)"/>
+<circle cx="104" cy="119" r="43" fill="none" stroke="#a5d6ff" stroke-width="12" stroke-dasharray="4.22 265.96" stroke-dashoffset="-265.96" transform="rotate(-90 104 119)"/>
+<text x="104" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#c9d1d9" font-weight="bold" text-anchor="middle" letter-spacing="0.4">LANGUAGES</text>
+<circle cx="188" cy="69.0" r="3" fill="#58a6ff"/>
+<text x="198" y="73.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">Python</text>
+<text x="477" y="73.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">65.7%</text>
+<circle cx="188" cy="89.0" r="3" fill="#3fb950"/>
+<text x="198" y="93.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">TypeScript</text>
+<text x="477" y="93.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">12.8%</text>
+<circle cx="188" cy="109.0" r="3" fill="#d2a8ff"/>
+<text x="198" y="113.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">HTML</text>
+<text x="477" y="113.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">10.0%</text>
+<circle cx="188" cy="129.0" r="3" fill="#f0883e"/>
+<text x="198" y="133.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">JavaScript</text>
+<text x="477" y="133.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">6.5%</text>
+<circle cx="188" cy="149.0" r="3" fill="#79c0ff"/>
+<text x="198" y="153.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">C++</text>
+<text x="477" y="153.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">3.4%</text>
+<circle cx="188" cy="169.0" r="3" fill="#a5d6ff"/>
+<text x="198" y="173.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9" font-weight="normal" text-anchor="start">Other</text>
+<text x="477" y="173.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e" font-weight="normal" text-anchor="end">1.6%</text>
 </svg>
