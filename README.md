@@ -9,10 +9,12 @@ AI & Machine Learning student · Bengaluru, India
 
 ---
 
-## GitHub stats
+## Work & interests
 
-![GitHub Stats](./assets/github-stats.svg)
+![Work and interests](./assets/github-stats.svg)
 
-![Top Languages](./assets/top-langs.svg)
+## Languages
+
+![Language breakdown](./assets/top-langs.svg)
 
 </div>
