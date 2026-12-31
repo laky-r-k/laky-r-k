@@ -9,10 +9,8 @@ AI & Machine Learning student · Bengaluru, India
 
 ---
 
-## GitHub stats
+## Find me on GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laky-r-k&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=laky-r-k&layout=compact&theme=transparent)
+[View my GitHub profile and contribution activity](https://github.com/laky-r-k) · [Browse my repositories](https://github.com/laky-r-k?tab=repositories)
 
 </div>
