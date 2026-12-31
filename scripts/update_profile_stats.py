@@ -41,7 +41,7 @@ def stats_card(user, repositories):
     ]
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="170" viewBox="0 0 495 170" role="img" aria-labelledby="title">',
-        "<title id=\"title\">GitHub stats</title>",
+        '<title id="title">GitHub stats</title>',
         '<rect x="1" y="1" width="493" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>',
         svg_text(24, 34, f"{USERNAME} — GitHub Stats", 18, "#24292f", "600"),
     ]
@@ -49,16 +49,16 @@ def stats_card(user, repositories):
     for (label, value), (x, y) in zip(values, positions):
         parts.append(svg_text(x, y, label, 12))
         parts.append(svg_text(x, y + 24, value, 20, "#0969da", "600"))
-    parts.append("</svg>")
-    return "\n".join(parts)
+    parts.append('</svg>')
+    return '\n'.join(parts)
 
 
 def languages_card(totals):
     ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)[:5]
-    total = sum(value for _, value in ranked)
+    total = sum(totals.values())
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="220" viewBox="0 0 495 220" role="img" aria-labelledby="title">',
-        "<title id=\"title\">Top languages</title>",
+        '<title id="title">Top languages</title>',
         '<rect x="1" y="1" width="493" height="218" rx="8" fill="#ffffff" stroke="#d0d7de"/>',
         svg_text(24, 34, "Top Languages", 18, "#24292f", "600"),
     ]
@@ -76,8 +76,8 @@ def languages_card(totals):
                 f'<rect x="24" y="{y + 17}" width="{446 * percent / 100:.2f}" '
                 f'height="6" rx="3" fill="{colors[index]}"/>'
             )
-    parts.append("</svg>")
-    return "\n".join(parts)
+    parts.append('</svg>')
+    return '\n'.join(parts)
 
 
 def main():
